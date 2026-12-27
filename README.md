@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16202E,100:1E3A8A&height=180&section=header&text=Na%20Seung%20Min&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%7C%20AI%20Engineering&descAlignY=58&descSize=18" alt="header">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16202E,100:1E3A8A&height=180&section=header&text=NA%20SEUNG%20MIN&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%7C%20AI%20Engineering&descAlignY=58&descSize=18" alt="header">
 </p>
 
 <p align="center">
